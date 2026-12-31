@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><title>윷놀이</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="진짜로 구르는 윷가락, 돼지 개 양 소 말이 달리는 말판. 혼자서도, 온 가족이 편을 먹고도, 멀리 있는 사람과도.">
+<meta name="theme-color" content="#120907"><meta property="og:title" content="윷놀이"><meta property="og:description" content="진짜로 구르는 윷가락. 설치 없이 바로 던져 보세요."><meta property="og:image" content="https://leskhe0520.github.io/yutnori/og.png"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<!--HEAD-->
+<style>/*CSS*/</style></head>
+<body data-s="load">
+<canvas id="cv" aria-hidden="true"></canvas>
+<div id="vig" aria-hidden="true"></div><div id="air" aria-hidden="true"><i style="--x:11%;--d:9s;--o:-0s;--s:2px;--w:-30px"></i><i style="--x:48%;--d:14s;--o:-1s;--s:5px;--w:-1px"></i><i style="--x:85%;--d:11s;--o:-2s;--s:4px;--w:28px"></i><i style="--x:22%;--d:16s;--o:-3s;--s:3px;--w:-3px"></i><i style="--x:59%;--d:13s;--o:-4s;--s:2px;--w:26px"></i><i style="--x:96%;--d:10s;--o:-5s;--s:5px;--w:-5px"></i><i style="--x:33%;--d:15s;--o:-6s;--s:4px;--w:24px"></i><i style="--x:70%;--d:12s;--o:-7s;--s:3px;--w:-7px"></i><i style="--x:7%;--d:9s;--o:-8s;--s:2px;--w:22px"></i><i style="--x:44%;--d:14s;--o:-9s;--s:5px;--w:-9px"></i><i style="--x:81%;--d:11s;--o:-10s;--s:4px;--w:20px"></i><i style="--x:18%;--d:16s;--o:-11s;--s:3px;--w:-11px"></i><i style="--x:55%;--d:13s;--o:-12s;--s:2px;--w:18px"></i><i style="--x:92%;--d:10s;--o:-13s;--s:5px;--w:-13px"></i></div>
+<div id="load"><b data-t="윷놀이">윷놀이</b><span data-t="돗자리를 펴고 있어요">돗자리를 펴고 있어요</span></div>
+<div id="live" class="vh" aria-live="polite"></div>
+
+<main id="home" hidden>
+  <header><h1><span data-t="윷놀이">윷놀이</span><i id="seal" aria-hidden="true"><span id="sealT">윷판</span></i></h1><p id="hsub" data-t="돗자리를 눌러 한번 던져 보세요">돗자리를 눌러 한번 던져 보세요</p></header>
+  <button id="toy" aria-label="돗자리에 윷 던져 보기" data-ta="돗자리에 윷 던져 보기"></button>
+  <nav id="menu">
+    <button class="stk" id="mSolo"><b data-t="혼자 겨루기">혼자 겨루기</b><span id="mSoloX" data-t="동물 다섯과 한 판">동물 다섯과 한 판</span><img id="mSoloF" alt=""></button>
+    <button class="cd" id="mCup"><div></div><b data-t="윷대회">윷대회</b><span id="mCupX" data-t="황소를 걸고">황소를 걸고</span></button>
+    <button class="cd" id="mFam"><div></div><b data-t="한자리에서">한자리에서</b><span data-t="가족과 편 먹고">가족과 편 먹고</span></button>
+    <button class="cd" id="mNet"><div></div><b data-t="멀리서">멀리서</b><span data-t="주소로 초대해">주소로 초대해</span></button>
+    <div id="more"><button id="mLearn"><svg><use href="#i-book"/></svg><u data-t="배우기">배우기</u></button><button id="mFort"><svg><use href="#i-luck"/></svg><u data-t="윷점">윷점</u></button><button id="mRec"><svg><use href="#i-med"/></svg><u data-t="기록">기록</u></button><button id="mSkin"><svg><use href="#i-brush"/></svg><u data-t="꾸미기">꾸미기</u></button><button id="mSet"><svg><use href="#i-gear"/></svg><u data-t="설정">설정</u></button></div>
+    <button id="mInst" hidden data-t="홈 화면에 설치하기">홈 화면에 설치하기</button>
+  </nav>
+</main>
+
+<main id="game" hidden>
+  <div id="bar"><button class="ic" id="gMenu" aria-label="메뉴" data-ta="메뉴"><svg><use href="#i-menu"/></svg></button><button class="ic" id="gHint" aria-label="훈수" data-ta="훈수"><svg><use href="#i-bulb"/></svg></button><button class="ic" id="gTalk" aria-label="한마디" data-ta="한마디"><svg><use href="#i-talk"/></svg></button></div>
+  <div id="who"></div>
+  <div id="odds" hidden><i></i><span></span><span></span></div>
+  <div id="say" role="status"></div>
+  <div id="tray"></div>
+  <div id="vs" aria-hidden="true"></div>
+  <div id="call" aria-hidden="true"></div>
+  <button id="throw" hidden><i></i><b data-t="던지기">던지기</b><span data-t="꾹 누르면 힘이 모여요">꾹 누르면 힘이 모여요</span></button>
+  <div id="moves" class="vh"></div>
+  <section id="coach" hidden><div id="coT"></div><div id="coB"></div></section>
+  <section id="rev" hidden></section>
+</main>
+
+<dialog id="dlg"><div id="dl"></div></dialog>
+<div id="toast" role="status"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+<symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/></symbol>
+<symbol id="i-talk" viewBox="0 0 24 24"><path d="M4 5h16v11H11l-4 4v-4H4z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-1.500-5-2-8-1.500v13c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500v-13C17 4 14 4.500 12 6zM12 6v13"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></symbol>
+<symbol id="i-med" viewBox="0 0 24 24"><circle cx="12" cy="15" r="5.5"/><path d="M8.5 10.5L5 3h5l2 4 2-4h5l-3.500 7.500"/></symbol>
+<symbol id="i-brush" viewBox="0 0 24 24"><path d="M20 4L10 14M10 14c-3-1-5 1-5 3s-1 3-2 3c5 1 9-1 9-4z"/></symbol>
+<symbol id="i-luck" viewBox="0 0 24 24"><path d="M7 8h10l2 3c1 6-2 10-7 10s-8-4-7-10zM8 8c-1-2-1-3 0-5 1.500 1.500 2.500 1.500 4 0 1.500 1.500 2.500 1.500 4 0 1 2 1 3 0 5"/></symbol>
+<symbol id="i-prev" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol><symbol id="i-next" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+</defs></svg>
+<script>/*APP*/</script></body></html>

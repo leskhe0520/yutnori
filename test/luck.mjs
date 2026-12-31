@@ -1,0 +1,5 @@
+// 던지기 운의 평균은 0이어야 하고, 승률은 실제로 이긴 비율과 맞아야 한다
+import fs from'fs';import*as R from'../web/rules.js';import*as A from'../web/brain.js';const b=fs.readFileSync('engine/net.i16');A.load(b.buffer.slice(b.byteOffset,b.byteOffset+b.length));
+const roll=()=>{let u=Math.random();for(let r=0;r<7;r++)if((u-=A.PR[r])<0)return r;return 2};let s=[0,0],n=+process.argv[2]||400,bin=Array.from({length:10},()=>[0,0,0]),by=Array(7).fill(0);
+for(let k=0;k<n;k++){let g=R.fresh([{a:0,m:[{i:null,n:'',b:4}]},{a:1,m:[{i:null,n:'',b:4}]}],{},k%2),L=[0,0],V=[];while(g.ph!='over'){if(g.ph=='throw'){const r=roll(),d=A.thrown(g,r)-A.expect(g);L[g.turn]+=d;by[r]+=d;if(g.turn==0)V.push(A.win(g,0));g=R.apply(g,{k:'throw',r})[0]}else g=R.apply(g,{k:'move',...A.pick(g,4)})[0]}s[0]+=L[0];s[1]+=L[1];for(const v of V){const q=bin[Math.min(9,v*10|0)];q[0]++;q[1]+=v;q[2]+=g.win==0}}
+console.log('운 평균',s.map(x=>(x/n).toFixed(3)),'결과별',by.map(x=>(x/n).toFixed(3)).join(' '));for(const[c,v,w]of bin)if(c)console.log((v/c).toFixed(3),(w/c).toFixed(3),c);

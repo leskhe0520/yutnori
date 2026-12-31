@@ -1,0 +1,538 @@
+언어¦Language¦言語¦语言
+m:나¦You¦あなた¦你
+m:상대¦Opponent¦相手¦对方
+m:도순이¦Dosun¦ドスニ¦猪小妞
+m:개똥이¦Gaedong¦ケドン¦旺旺
+m:걸이¦Geori¦コリ¦羊咩咩
+m:윷쇠¦Yutsoe¦ユッセ¦牛大壮
+m:모돌이¦Modol¦モドリ¦千里马
+s:마을¦Village¦村¦乡村
+s:고을¦Town¦町¦县城
+s:한양¦Capital¦都¦京城
+z:쌀¦Rice¦米¦米
+z:비단¦Silk¦絹¦绸
+z:황소¦Ox¦牛¦牛
+r:빽도¦Back-do¦ペクト¦退步猪
+r:도¦Do¦ト¦猪
+r:개¦Gae¦ケ¦狗
+r:걸¦Geol¦コル¦羊
+r:윷¦Yut¦ユッ¦牛
+r:모¦Mo¦モ¦马
+r:낙¦Out¦落ち¦出界
+a:돼지¦Pig¦豚¦猪
+a:개¦Dog¦犬¦狗
+a:양¦Sheep¦羊¦羊
+a:소¦Ox¦牛¦牛
+a:말¦Horse¦馬¦马
+g:잡기¦Capture¦捕獲¦吃子
+g:업기¦Stack¦重ねる¦叠子
+g:나기¦Finish¦上がり¦到家
+g:추천¦Best¦おすすめ¦推荐
+f:풍덩¦Splash¦ドボン¦落水
+f:업둥이¦Free|Ride¦おんぶ¦捎带
+f:한 번 더¦Throw|Again¦もう|一回¦再掷|一次
+b:모¦1st¦第一角¦第一角
+b:뒷모¦2nd¦第二角¦第二角
+b:찌모¦3rd¦第三角¦第三角
+b:참먹이¦Start¦出発¦起点
+b:방¦Center¦中央¦中心
+n:도¦R1¦右1¦右1
+n:개¦R2¦右2¦右2
+n:걸¦R3¦右3¦右3
+n:윷¦R4¦右4¦右4
+n:모¦First Corner¦第一角¦第一角
+n:뒷도¦T1¦上1¦上1
+n:뒷개¦T2¦上2¦上2
+n:뒷걸¦T3¦上3¦上3
+n:뒷윷¦T4¦上4¦上4
+n:뒷모¦Second Corner¦第二角¦第二角
+n:찌도¦L1¦左1¦左1
+n:찌개¦L2¦左2¦左2
+n:찌걸¦L3¦左3¦左3
+n:찌윷¦L4¦左4¦左4
+n:찌모¦Third Corner¦第三角¦第三角
+n:날도¦B1¦下1¦下1
+n:날개¦B2¦下2¦下2
+n:날걸¦B3¦下3¦下3
+n:날윷¦B4¦下4¦下4
+n:참먹이¦Start¦出発¦起点
+n:모도¦X1¦斜1¦斜1
+n:모개¦X2¦斜2¦斜2
+n:방¦Center¦中央¦中心
+n:속윷¦X3¦斜3¦斜3
+n:속모¦X4¦斜4¦斜4
+n:뒷모도¦Y1¦斜5¦斜5
+n:뒷모개¦Y2¦斜6¦斜6
+n:사려¦Y3¦斜7¦斜7
+n:안찌¦Y4¦斜8¦斜8
+j:, ¦. ¦。¦，
+p:. ¦. ¦。¦。
+l:, ¦, ¦、¦、
+윷놀이¦Yutnori¦ユンノリ¦掷柶戏
+돗자리를 펴고 있어요¦Rolling out the mat…¦ござを敷いています¦正在铺席子…
+돗자리를 눌러 한번 던져 보세요¦Tap the mat to give it a throw¦ござをタップして投げてみよう¦点一下席子，掷一把试试
+돗자리에 윷 던져 보기¦Throw the yut sticks on the mat¦ござにユッを投げてみる¦在席子上掷柶试试
+혼자 겨루기¦Play solo¦ソロ対戦¦单人对战
+동물 다섯과 한 판¦Five animal rivals to beat¦5匹の動物と勝負¦和五位动物高手过招
+윷대회¦Yut Cup¦大会¦掷柶大赛
+황소를 걸고¦Win the ox¦牛をかけて¦赢头牛回家
+한자리에서¦Together¦みんなで¦围坐同玩
+가족과 편 먹고¦Family teams¦家族でチーム戦¦全家分队玩
+멀리서¦Online¦オンライン¦线上同玩
+주소로 초대해¦Invite by link¦リンクで招待¦发链接邀请
+배우기¦Learn¦学ぶ¦学习
+윷점¦Fortune¦占い¦占卜
+기록¦Stats¦戦績¦战绩
+꾸미기¦Style¦着せ替え¦装扮
+설정¦Settings¦設定¦设置
+홈 화면에 설치하기¦Install to home screen¦ホーム画面に追加¦安装到主屏幕
+메뉴¦Menu¦メニュー¦菜单
+훈수¦Hint¦ヒント¦支招
+한마디¦Quick chat¦ひとこと¦快捷短语
+던지기¦Throw¦投げる¦掷柶
+꾹 누르면 힘이 모여요¦Hold to build up power¦長押しで力をためる¦按住蓄力
+닫기¦Close¦閉じる¦关闭
+말 수¦Pieces¦コマの数¦棋子数
+2개¦2¦2個¦2枚
+3개¦3¦3個¦3枚
+4개¦4¦4個¦4枚
+빽도¦Back-do¦ペクト¦退步猪
+쓰기¦On¦あり¦开启
+안 쓰기¦Off¦なし¦关闭
+낙¦Out throws¦落ち¦出界
+잔치 칸¦Party spaces¦お楽しみマス¦惊喜格
+없이¦Off¦なし¦关闭
+풍덩, 업둥이, 한 번 더¦Splash, Free Ride, Throw Again¦ドボン・おんぶ・もう一回¦落水、捎带、再掷一次
+제한 시간¦Time limit¦制限時間¦限时
+없음¦None¦なし¦不限
+15초¦15 sec¦15秒¦15秒
+30초¦30 sec¦30秒¦30秒
+두던 판을 이어서 둘 수 있어요¦Pick up where you left off¦対局の続きから¦继续上次的对局
+지금까지 {0}판, {1}승¦{0} {0#game#games}, {1} {1#win#wins} so far¦これまで{0}戦{1}勝¦已玩{0}局，胜{1}局
+8강¦Quarterfinal¦準々決勝¦八强赛
+4강¦Semifinal¦準決勝¦半决赛
+결승¦Final¦決勝¦决赛
+받은 황소 {0}마리¦{0} {0#ox#oxen} won¦獲得した牛{0}頭¦已赢得{0}头牛
+새해¦새해¦新春¦新春
+윷판¦윷판¦遊戯¦掷柶
+한 판 겨루기¦Ready to play¦いざ勝負¦对局开始
+두던 판이 있어요¦You have a game in progress¦途中の対局があります¦有一局还没下完
+{0}의 판이에요.¦Players: {0}¦{0}の対局です。¦对局者：{0}
+새 판¦New game¦新しく始める¦新开一局
+이어 하기¦Resume¦続きから¦继续对局
+윷놀이가 처음이세요?¦New to Yutnori?¦ユンノリは初めてですか？¦第一次玩掷柶戏？
+말판이 익숙하지 않다면 먼저 배워 보세요. 직접 던지고 옮기면서 3분이면 됩니다.¦If the board looks unfamiliar, start with the lessons. You'll throw and move for yourself, and it only takes three minutes.¦盤に慣れていなければ、まずはレッスンから。実際に投げて動かしながら、3分で覚えられます。¦如果对棋盘还不熟悉，不妨先学一学。边掷边走，三分钟就能上手。
+배우고 시작하기¦Learn first¦先に学ぶ¦先学再玩
+바로 두기¦Play now¦すぐに始める¦直接开始
+누구와 둘까요?¦Who do you want to play?¦誰と対戦しますか？¦想和谁对局？
+이겨 봤어요¦Beaten¦勝利済み¦已战胜
+{0}단계¦Level {0}¦レベル{0}¦{0}级
+셋까지 골라 여럿이 겨룰 수도 있어요.¦You can pick up to three opponents at once.¦相手は3人まで選べます。¦最多可以同时选三位对手。
+내 동물¦Your animal¦あなたの動物¦你的动物
+규칙¦Rules¦ルール¦规则
+시작하기¦Start¦始める¦开始
+{0:과/와} 시작하기¦Play {0}¦{0}と対戦する¦挑战{0}
+엄마¦Mom¦ママ¦妈妈
+아빠¦Dad¦パパ¦爸爸
+한자리에서 함께¦Play together¦みんなで遊ぶ¦围坐同玩
+한 편에 여러 사람을 넣으면 돌아가며 던져요. 동물 그림을 누르면 바뀝니다.¦Put several people on a team and they'll take turns throwing. Tap an animal to change it.¦1チームに何人か入れると、交代で投げます。動物の絵をタップすると変わります。¦一队可以有好几个人，大家轮流掷。点动物头像可以更换。
+{0}, 눌러서 바꾸기¦{0}, tap to change¦{0}、タップで変更¦{0}，点按更换
+{0} 편¦Team {0}¦{0}チーム¦{0}组
+빼기¦Remove¦削除¦移除
+이름¦Name¦名前¦名字
+사람 더하기¦Add player¦人を追加¦加人
+편 하나 더¦Add a team¦チームを追加¦再加一队
+빠르기¦Speed¦速さ¦速度
+보통¦Normal¦ふつう¦正常
+빠르게¦Fast¦速い¦快
+아주 빠르게¦Very fast¦とても速い¦极快
+소리¦Sound¦効果音¦音效
+윷가락과 말이 내는 소리¦Sticks and pieces¦ユッやコマの音¦木柶和棋子的声音
+음악¦Music¦音楽¦音乐
+굿거리장단에 얹은 가야금 가락¦Gayageum zither over a traditional Korean rhythm¦韓国の伝統的な拍子にのせた伽耶琴の調べ¦伽倻琴配上韩国传统节拍
+진동¦Vibration¦振動¦振动
+폰에서만 울려요¦Phones only¦スマートフォンのみ¦仅手机有效
+승률 막대¦Win chance bar¦勝率バー¦胜率条
+둘이 겨룰 때 누가 앞섰는지 보여 줘요¦Shows who's ahead in two-sided games¦2者の対戦で、どちらが優勢かを表示します¦双方对局时显示谁占上风
+아까운 수 알려 주기¦Point out missed moves¦惜しい手を知らせる¦提醒失误
+혼자 둘 때 크게 손해 본 수를 짚어 줘요¦Tells you when a solo move costs you a lot¦ひとりで対戦中、大きく損をした手を教えます¦单人对战时，走了明显吃亏的一步会提醒你
+하나뿐인 수는 알아서 두기¦Play forced moves automatically¦一択の手は自動で進める¦唯一走法自动走
+옮길 곳이 한 곳이면 기다리지 않아요¦No waiting when there's only one legal move¦動かせる手が一つなら待ちません¦只有一种走法时不再等待
+두 번 눌러 옮기기¦Tap twice to move¦2回タップで動かす¦点两次才走棋
+잘못 누르는 일이 잦다면 켜세요¦Turn this on if you often tap by mistake¦押し間違いが多いときにオンにしてください¦如果经常误触，可以打开
+밭 이름 보기¦Show space names¦マスの名前を表示¦显示格子名称
+스물아홉 밭의 이름을 판에 적어요¦Labels all 29 spaces on the board¦29マスすべての名前を盤に書き込みます¦在棋盘上标出全部29个格子的名称
+화면을 가볍게¦Lighter graphics¦画面を軽くする¦流畅模式
+움직임이 버벅이면 켜세요¦Turn this on if the animation stutters¦動きがカクつくときにオンにしてください¦画面卡顿时请打开
+놀이 방법¦How to play¦遊び方¦玩法
+규칙 한눈에¦The rules in brief¦ルールまとめ¦规则速览
+네 가락을 던져 배가 보이는 수만큼 갑니다. 도 1, 개 2, 걸 3, 윷 4, 모 5칸이고 윷과 모는 한 번 더 던져요. 말은 참먹이에서 나와 시계 반대 방향으로 돌고, 모와 뒷모와 방에 딱 서면 다음부터 지름길로 갑니다. 상대 말이 있는 밭에 서면 잡고 한 번 더 던지고, 내 말이 있는 밭에 서면 업어서 함께 다녀요. 참먹이를 지나면 납니다. 모든 말을 먼저 내는 편이 이깁니다.¦Throw the four sticks and count the flat sides facing up. Do is 1 space, Gae 2, Geol 3, Yut 4 and Mo 5, and Yut and Mo give you another throw. Pieces enter at Start and travel counterclockwise. Stop exactly on the First Corner, the Second Corner or the Center, and your next move takes the shortcut. Land on an opponent to capture it and throw again. Land on your own piece and the two travel together. A piece finishes when it moves past Start. The first side to bring every piece home wins.¦4本のユッを投げ、平らな面が上を向いた本数だけ進みます。トは1マス、ケは2、コルは3、ユッは4、モは5マスで、ユッとモが出たらもう一度投げられます。コマは出発点から入り、反時計回りに進みます。第一角・第二角・中央にぴったり止まると、次から近道を通れます。相手のコマがいるマスに止まると捕まえて、もう一度投げられます。自分のコマがいるマスに止まると、重なって一緒に進みます。出発点を通り過ぎれば上がりです。すべてのコマを先に上がらせた側の勝ちです。¦掷出四根木柶，几个平面朝上就走几格：猪1格、狗2格、羊3格、牛4格、马5格，掷出牛或马可以再掷一次。棋子从起点出发，沿逆时针方向前进。正好停在第一角、第二角或中心时，下一步就能走近路。停在对方棋子所在的格子可以吃掉它，并再掷一次；停在己方棋子所在的格子就叠在一起同行。越过起点就算到家，先让所有棋子到家的一方获胜。
+빽도는 붉은 표시가 있는 가락만 배가 보일 때이고 한 칸 뒤로 갑니다. 판에 말이 없으면 그냥 넘어가요. 윷가락이 돗자리를 벗어나면 낙이고 그 던지기는 없던 일이 됩니다.¦Back-do is when only the stick with the red mark lands flat side up: move one space back. If you have no pieces on the board, it is simply skipped. If a stick leaves the mat, the throw is out and doesn't count.¦ペクトは、赤い印のある1本だけが平らな面を上にしたときの目で、1マス戻ります。盤上に自分のコマがなければ、そのまま流れます。ユッがござの外に出ると「落ち」となり、その一投は無効です。¦只有带红色标记的那根平面朝上时，就是“退步猪”，要后退一格；如果棋盘上没有己方棋子，则直接跳过。只要有木柶滚出席子，就算出界，这一掷作废。
+윷이 공평한가요?¦Are the sticks fair?¦ユッは公平ですか？¦掷柶公平吗？
+결과를 미리 정해 두지 않아요. 가락 넷이 어느 쪽이 위인지 고르게 섞인 채 손을 떠나고, 떨어지고 부딪혀 멎은 모습을 그대로 읽습니다. 보통 세기로 수천 번 던져 잰 값은 도 14, 개 35, 걸 35, 윷 13, 모 3퍼센트쯤이고 도 가운데 넷에 하나가 빽도예요. 컴퓨터도 똑같이 던집니다.¦Nothing is decided in advance. The four sticks leave your hand with their sides evenly shuffled, and the game reads them exactly as they fall, collide and come to rest. Over thousands of throws at normal power, we measured about 14% Do, 35% Gae, 35% Geol, 13% Yut and 3% Mo, and roughly one Do in four is a Back-do. The computer throws the very same way.¦結果をあらかじめ決めることはありません。4本は表裏が均等に混ざった状態で手を離れ、落ちてぶつかり、止まった姿をそのまま読み取ります。ふつうの強さで何千回も投げて測ると、トは約14％、ケ35％、コル35％、ユッ13％、モ3％で、トの4回に1回ほどがペクトでした。コンピューターもまったく同じように投げます。¦结果绝不会预先设定。四根木柶出手时正反面均匀打乱，落下、碰撞、停稳之后是什么样，就读成什么。我们用正常力度掷了数千次，测得猪约14%、狗35%、羊35%、牛13%、马3%，其中大约每四次“猪”就有一次是退步猪。电脑也是用同样的方式掷的。
+단축키¦Keyboard shortcuts¦キーボード操作¦快捷键
+스페이스를 눌렀다 떼면 던지기, 숫자로 패 고르기, H로 훈수를 볼 수 있어요.¦Hold and release Space to throw, press a number to choose a result, and press H for a hint.¦スペースキーを押して離すと投げ、数字キーで目を選び、Hキーでヒントを表示します。¦按住再松开空格键即可掷柶，数字键选择点数，H键查看支招。
+윷놀이 4.0. 기록과 설정은 이 기기에만 저장되고 어디로도 보내지 않아요.¦Yutnori 4.0. Your stats and settings are stored only on this device and are never sent anywhere.¦ユンノリ 4.0　戦績と設定はこの端末にだけ保存され、外部に送信されることはありません。¦掷柶戏 4.0。战绩和设置只保存在本设备上，不会发送到任何地方。
+라이선스¦Licenses¦ライセンス¦开源许可
+잠깐¦Paused¦ひとやすみ¦暂停
+빈자리에 앉기¦Take an empty seat¦空いた席に座る¦坐到空位上
+방에서 나가기¦Leave the room¦部屋を出る¦离开房间
+그만하기¦Quit¦やめる¦退出
+첫 화면으로¦Back to home¦ホームに戻る¦返回首页
+두던 판은 저장돼요. 나중에 이어서 둘 수 있어요.¦Your game is saved. You can pick it up again later.¦対局は保存されます。あとで続きから遊べます。¦对局已自动保存，之后可以接着下。
+빽도! 한 칸 뒤로¦Back-do! One step back¦ペクト！1マス戻る¦退步猪！后退一格
+도! 한 칸¦Do! One space¦ト！1マス進む¦猪！走一格
+개! 두 칸¦Gae! Two spaces¦ケ！2マス進む¦狗！走两格
+걸! 세 칸¦Geol! Three spaces¦コル！3マス進む¦羊！走三格
+윷이야! 한 번 더¦Yut! Throw again¦ユッ！もう一回¦牛！再掷一次
+모야! 한 번 더¦Mo! Throw again¦モ！もう一回¦马！再掷一次
+낙! 돗자리 밖으로 나갔어요¦Out! A stick left the mat¦落ち！ござの外に出ました¦出界！滚到席子外面了
+사파리 아래쪽의 공유 단추를 누르고 ‘홈 화면에 추가’를 고르세요. 설치하면 인터넷 없이도 혼자 두고 배울 수 있어요.¦Tap the Share button in Safari, then choose “Add to Home Screen.” Once installed, you can play solo and take the lessons offline.¦Safariの共有ボタンをタップし、「ホーム画面に追加」を選んでください。追加しておけば、オフラインでもひとりで対戦したり学んだりできます。¦在 Safari 中点“共享”按钮，再选择“添加到主屏幕”。安装后没有网络也能单人对战和学习。
+이 브라우저에서는 3D 화면을 열 수 없어요. 크롬이나 사파리 최신판으로 열어 주세요.¦This browser can't show 3D graphics. Please try the latest version of Chrome or Safari.¦このブラウザーでは3D画面を表示できません。最新のChromeまたはSafariで開いてください。¦当前浏览器无法显示3D画面，请使用最新版的 Chrome 或 Safari 打开。
+대¦vs¦対¦对
+{0:이/가} 던졌어요¦{0} threw¦{0}が投げました¦{0}掷出了木柶
+잡았다!¦Captured!¦つかまえた！¦吃掉了！
+한 번 더 던져요¦Throw again¦もう一回投げられます¦再掷一次
+났음¦home¦上がり¦到家
+처음부터 다시 가요¦Back to the beginning¦ふりだしに戻ります¦回到起点重新出发
+기다리던 말이 업혔어요¦A waiting piece hops on¦待機中のコマをおんぶしました¦捎上了一枚等候的棋子
+또 던져요¦Another throw¦もう一回投げられます¦可以再掷一次
+더 좋은 수가 있었어요. {0}: {1}.¦There was a better move. {0}. {1}.¦もっと良い手がありました。{0}。{1}。¦刚才有更好的走法。{0}：{1}。
+{0:으로/로} {1}의 말을 내기¦{0}: {1} → home¦{0}で{1}のコマを上がらせる¦用“{0}”让{1}的棋子到家
+{0:으로/로} {1}의 말을 {2:으로/로}¦{0}: {1} → {2}¦{0}で{1}のコマを{2}へ¦用“{0}”把{1}的棋子走到{2}
+{0:으로/로} 새 말을 {1:으로/로}¦{0}: new piece → {1}¦{0}で新しいコマを{1}へ¦用“{0}”派新棋子到{1}
+한 칸 뒤로¦One step back¦1マス戻る¦后退一格
+한 칸¦One space¦1マス進む¦走一格
+두 칸¦Two spaces¦2マス進む¦走两格
+세 칸¦Three spaces¦3マス進む¦走三格
+네 칸, 한 번 더¦Four spaces, throw again¦4マス進んで、もう一回¦走四格，再掷一次
+다섯 칸, 한 번 더¦Five spaces, throw again¦5マス進んで、もう一回¦走五格，再掷一次
+돗자리 밖으로 나갔어요¦A stick left the mat¦ござの外に出ました¦滚到席子外面了
+난 말 {0}개, 달리는 말 {1}개¦{0} home, {1} on the board¦上がり{0}個、盤上{1}個¦到家{0}枚，在途{1}枚
+자리 비움¦Away¦離席中¦暂离
+{0} 났음¦{0} home¦{0}個上がり¦{0}枚到家
+승률 {0}¦Win chance {0}¦勝率{0}¦胜率{0}
+{0} 차례¦{0}'s turn¦{0}の番¦轮到{0}
+한 번 더 던지세요¦Throw once more¦もう一度投げてください¦请再掷一次
+내 차례예요¦Your turn¦あなたの番です¦轮到你了
+옮길 말을 고르세요¦Choose a piece to move¦動かすコマを選んでください¦请选择要走的棋子
+{0:이/가} 던질 차례예요¦{0} is about to throw¦{0}が投げます¦轮到{0}掷柶
+{0:이/가} 옮길 차례예요¦{0} is about to move¦{0}がコマを動かします¦轮到{0}走棋
+한 번 더 누르면 옮겨요¦Tap again to move¦もう一度タップすると動きます¦再点一次就走
+{0}: {1}. 승률 {2}¦{0}. {1}. Win chance {2}.¦{0}。{1}。勝率{2}¦{0}：{1}。胜率{2}
+잡기¦Capturing¦つかまえる¦吃子
+{0:이/가} 나오면 잡을 수 있어요 ({1}). 살살 던질수록 낙이 적어요.¦You can capture with {0} ({1}). The softer you throw, the fewer sticks fall out.¦{0}が出ればつかまえられます（{1}）。そっと投げるほど「落ち」が減ります。¦掷出{0}就能吃子（{1}）。掷得越轻，越不容易出界。
+한 번에 잡을 수 있는 말은 없어요. 살살 던질수록 낙이 적어요.¦Nothing is within reach of a single throw. The softer you throw, the fewer sticks fall out.¦一投でつかまえられるコマはありません。そっと投げるほど「落ち」が減ります。¦眼下没有一掷就能吃到的棋子。掷得越轻，越不容易出界。
+승률의 흐름¦Win chance over the game¦勝率の推移¦胜率走势
+{0:이/가} 이겼어요¦{0} won¦{0}の勝ち¦{0}赢了
+이겼어요!¦You won!¦あなたの勝ち！¦你赢了！
+던지기 운 {0}, 말 쓰기로 놓친 승률 {1}%p¦Throwing luck {0}, win chance missed {1} pts¦投げ運 {0}、逃した勝率 {1}ポイント¦手气 {0}，走棋错失胜率 {1} 个百分点
+운이 따랐어요¦Luck was on your side¦運が味方しました¦运气不错
+운이 나빴어요¦Luck was against you¦運に恵まれませんでした¦手气欠佳
+운은 비슷했어요¦Luck was about even¦運はほぼ互角でした¦双方手气相当
+던지기가 승률을 {0}%p 올렸어요¦Your throws raised your win chance by {0} points¦投げ運で勝率が{0}ポイント上がりました¦掷柶让胜率提高了{0}个百分点
+던지기가 승률을 {0}%p 내렸어요¦Your throws lowered your win chance by {0} points¦投げ運で勝率が{0}ポイント下がりました¦掷柶让胜率降低了{0}个百分点
+흠잡을 데 없어요¦Flawless play¦完璧なコマ運び¦走得无可挑剔
+말을 잘 썼어요¦You played well¦上手なコマ運びでした¦走得很好
+아까운 수가 있어요¦Some moves got away¦惜しい手がありました¦有几步可惜了
+말 쓰기로 놓친 승률은 모두 {0}%p예요¦Your moves gave up {0} points of win chance in all¦コマ運びで逃した勝率は合計{0}ポイントです¦走棋一共错失了{0}个百分点的胜率
+새 배지: {0}¦New badge: {0}¦新しいバッジ：{0}¦获得新徽章：{0}
+복기하기¦Review game¦振り返る¦复盘
+첫 화면¦Home¦ホーム¦首页
+대진표로¦Back to bracket¦対戦表へ¦返回对阵表
+다음 판¦Next game¦もう一局¦再来一局
+{0}: 낙¦{0}: out¦{0}：落ち¦{0}：出界
+{0:이/가} {1:을/를} 던졌어요¦{0} threw {1}¦{0}が{1}を出しました¦{0}掷出了“{1}”
+승률은 그대로예요¦Win chance stayed the same¦勝率は変わりません¦胜率不变
+승률이 {0}%p 올랐어요¦Win chance went up {0} points¦勝率が{0}ポイント上がりました¦胜率上升{0}个百分点
+승률이 {0}%p 내렸어요¦Win chance went down {0} points¦勝率が{0}ポイント下がりました¦胜率下降{0}个百分点
+노란 길이 {0}%p 더 좋았어요. {1}.¦The yellow path was {0} points better. {1}.¦黄色の道のほうが{0}ポイント良い手でした。{1}。¦黄色路线要好{0}个百分点。{1}。
+가장 좋은 수였어요¦This was the best move¦最善の手でした¦这是最好的一步
+이전¦Previous¦前へ¦上一步
+다음¦Next¦次へ¦下一步
+아까운 수 {0}개¦Missed moves: {0}¦惜しい手 {0}¦失误 {0} 处
+끝내기¦Done¦終わる¦结束
+윷가락 읽기¦Reading the sticks¦ユッの読み方¦怎么看木柶
+윷가락에는 <b>둥근 등</b>과 <b>평평한 배</b>가 있어요. 네 가락을 던져 배가 몇 개 보이는지 셉니다. 한번 던져 보세요.¦Each stick has a <b>round back</b> and a <b>flat face</b>. Throw all four and count how many flat faces show. Go ahead and throw.¦ユッには<b>丸い背</b>と<b>平らな腹</b>があります。4本を投げて、平らな面がいくつ見えるかを数えます。まずは投げてみましょう。¦每根木柶都有<b>圆背</b>和<b>平面</b>。把四根一起掷出去，数一数有几个平面朝上。先掷一次试试吧。
+배가 하나면 도(한 칸), 둘이면 개(두 칸), 셋이면 걸(세 칸)이에요. 넷이 모두 배면 윷(네 칸), 하나도 안 보이면 모(다섯 칸)입니다. 다시 던져 보세요.¦One flat face is Do (1 space), two is Gae (2) and three is Geol (3). All four flat is Yut (4 spaces), and none at all is Mo (5 spaces). Throw again.¦平らな面が1つならト（1マス）、2つならケ（2マス）、3つならコル（3マス）。4つとも平らならユッ（4マス）、1つもなければモ（5マス）です。もう一度投げてみましょう。¦一个平面朝上是猪（1格），两个是狗（2格），三个是羊（3格）；四个全朝上是牛（4格），一个都没有则是马（5格）。再掷一次吧。
+도는 돼지, 개는 개, 걸은 양, 윷은 소, 모는 말에서 온 이름이라고 해요. 그래서 이 판의 말도 다섯 동물이랍니다.¦The names are said to come from farm animals: Do is the pig, Gae the dog, Geol the sheep, Yut the ox and Mo the horse. That's why these five are your playing pieces.¦名前の由来は家畜だといわれています。トは豚、ケは犬、コルは羊、ユッは牛、モは馬。だからこの盤のコマも、この5匹の動物なのです。¦据说这五个名称都取自家畜，猪、狗、羊、牛、马依次代表走一到五格。所以这副棋的棋子，也正是这五种动物。
+말 내보내기¦Entering a piece¦コマを出す¦派出棋子
+말은 오른쪽 아래 <b>참먹이</b>에서 나와 위로 올라갑니다. 걸이 나왔어요. 아래에서 기다리는 새 말을 누르거나, 갈 자리를 바로 눌러 보세요.¦Pieces enter at <b>Start</b>, in the lower right, and head up the board. You threw Geol. Tap the waiting piece below, or tap the space it will move to.¦コマは右下の<b>出発</b>から入り、上へ進みます。コルが出ました。下で待っている新しいコマか、行き先のマスをタップしてみましょう。¦棋子从右下角的<b>起点</b>出发，向上前进。你掷出了羊。点下方等候的新棋子，或者直接点要去的格子。
+세 칸을 가서 걸 자리에 섰어요.¦Three spaces up, and you're on R3.¦3マス進んで、右3に止まりました。¦走了三格，停在右3。
+이제 개가 나왔어요. 새 말을 하나 더 내도 되고, 나간 말을 더 보내도 됩니다. 마음대로 해 보세요.¦Now you have Gae. You can bring in another piece or move the one already on the board. It's up to you.¦今度はケが出ました。新しいコマを出しても、盤上のコマを進めてもかまいません。好きなほうを選んでください。¦这次掷出了狗。可以再派一枚新棋子，也可以让棋盘上的棋子继续走，随你选。
+어느 말을 움직일지 고르는 것이 윷놀이의 재미예요.¦Deciding which piece to move is the heart of the game.¦どのコマを動かすか。それを考えるのがユンノリの醍醐味です。¦走哪一枚棋子，正是掷柶戏的乐趣所在。
+지름길¦Shortcuts¦近道¦走近路
+큰 밭 <b>모</b>와 <b>뒷모</b>에 <b>딱 멈추면</b> 다음부터 가운데로 질러갈 수 있어요. 개로 모에 서 보세요.¦<b>Stop exactly</b> on the <b>First</b> or <b>Second Corner</b>, and your next move can cut through the middle. Use Gae to reach the First Corner.¦大きなマスの<b>第一角</b>か<b>第二角</b>に<b>ぴったり止まる</b>と、次から中央を突っ切れます。ケで第一角に止まってみましょう。¦在<b>第一角</b>或<b>第二角</b>这样的大格上<b>正好停下</b>，下一步就能从中间穿过去。用狗走到第一角吧。
+모에 섰어요. 이제 안쪽 길이 열립니다.¦You're on the First Corner. The inside path is open.¦第一角に止まりました。これで内側の道が開きます。¦到了第一角，内侧的路打开了。
+걸이 나왔어요. 모에 선 말을 움직이면 지름길로 들어갑니다.¦You threw Geol. Move the piece on the First Corner and it takes the shortcut.¦コルが出ました。第一角のコマを動かすと近道に入ります。¦掷出了羊。走第一角上的棋子，它就会拐进近路。
+가운데 큰 밭, 방에 닿았어요.¦You've reached the big space in the middle, the Center.¦真ん中の大きなマス、中央に着きました。¦到达正中央的大格——中心。
+방에 딱 멈췄다면 참먹이까지 세 칸이에요. 가장 짧은 길입니다. 걸로 가 보세요.¦From the Center it's only three spaces to Start, the shortest way home. Use Geol to get there.¦中央にぴったり止まれば、出発まではあと3マス。いちばん短い道です。コルで進んでみましょう。¦正好停在中心，离起点就只剩三格，这是最短的路。用羊走过去吧。
+모, 방, 참먹이로 오면 열한 칸, 바깥으로 돌면 스무 칸이에요.¦Through the First Corner and the Center the trip is 11 spaces. All the way around the outside, it's 20.¦第一角と中央を通れば11マス、外側をぐるりと回れば20マスです。¦经过第一角和中心只要走11格，绕外圈一周则要20格。
+상대 말이 있는 밭에 <b>딱 멈추면</b> 그 말을 잡아요. 잡힌 말은 처음부터 다시 가야 합니다. 걸로 말 한 마리를 잡아 보세요.¦<b>Stop exactly</b> on an opponent's space to capture that piece. It has to start all over again. Use Geol to make a capture.¦相手のコマがいるマスに<b>ぴったり止まる</b>と、そのコマをつかまえられます。つかまったコマは最初からやり直しです。コルで1匹つかまえてみましょう。¦<b>正好停在</b>对方棋子所在的格子上，就能吃掉它，被吃的棋子要从头走起。用羊吃掉一枚试试。
+잡았어요! 그리고 덤으로,¦Got it! And there's a bonus.¦つかまえました！しかも、おまけつきです。¦吃到了！而且还有奖励。
+잡으면 <b>한 번 더</b> 던집니다. 던져 보세요.¦A capture earns you <b>another throw</b>. Take it now.¦つかまえると<b>もう一度</b>投げられます。投げてみましょう。¦吃子之后可以<b>再掷一次</b>。来掷吧。
+지나치기만 해서는 잡을 수 없어요. 그래서 상대보다 몇 칸 뒤에 있느냐가 중요합니다.¦Passing over a piece doesn't capture it, so what matters is how many spaces behind your target you are.¦通り過ぎるだけではつかまえられません。だから、相手の何マス後ろにいるかが大切なのです。¦只是路过并不能吃子，所以你落后对方几格就很关键。
+업기¦Stacking¦重ねる¦叠子
+내 말이 있는 밭에 다른 내 말이 서면 <b>업고</b> 함께 다녀요. 새 말을 내서 업어 보세요.¦Land on your own piece and the two <b>stack</b> and travel together. Enter a new piece to make a stack.¦自分のコマがいるマスに止まると、<b>重なって</b>一緒に進みます。新しいコマを出して重ねてみましょう。¦停在己方棋子所在的格子上，两枚棋子就会<b>叠在一起</b>同行。派一枚新棋子去叠上吧。
+둘이 하나가 됐어요.¦Two pieces, now moving as one.¦2つがひとつになりました。¦两枚棋子合二为一了。
+업은 말은 한 번에 같이 움직여요. 모로 가 볼까요?¦A stack moves all at once. How about a Mo?¦重なったコマは一度に動きます。モで進んでみましょうか。¦叠起来的棋子会一起走。用马走走看？
+두 마리가 다섯 칸을 갔어요. 대신 잡히면 둘 다 처음으로 돌아갑니다.¦Two pieces just moved five spaces each. The catch: if they're captured, both go back to the beginning.¦2匹まとめて5マス進みました。その代わり、つかまると2匹とも最初からです。¦两枚棋子一口气走了五格。不过一旦被吃，两枚都得从头再来。
+말 내기¦Finishing¦上がり¦棋子到家
+참먹이를 <b>지나가야</b> 말이 납니다. 날윷에 있는 말을 도로 옮겨 보세요.¦A piece must <b>move past Start</b> to finish. Move the piece on B4 with Do.¦コマは出発を<b>通り過ぎる</b>と上がりです。下4のコマをトで動かしてみましょう。¦棋子要<b>越过起点</b>才算到家。用猪走下4的棋子试试。
+참먹이에 섰지만 아직 난 것이 아니에요.¦It's on Start, but it hasn't finished yet.¦出発に止まりましたが、まだ上がりではありません。¦虽然到了起点，但还不算到家。
+여기서는 무엇이 나와도 나갈 수 있어요. 도로 내 보세요.¦From here, any throw will do. Finish with Do.¦ここからはどの目が出ても上がれます。トで上がりましょう。¦停在这里，掷出什么都能到家。用猪走完吧。
+말 하나가 났어요. 네 마리를 먼저 내면 이깁니다.¦One piece is home. Bring all four home first and you win.¦1つ上がりました。4つ全部を先に上がらせれば勝ちです。¦一枚棋子到家了。先让四枚全部到家就获胜。
+순서 고르기¦Choosing the order¦使う順番¦选择先后
+윷이나 모가 나오면 한 번 더 던지고, 나온 것을 <b>아무 순서로나</b> 쓸 수 있어요. 도와 모가 있습니다. 뒷도에 있는 상대를 잡아 보세요. 아래 패를 눌러 바꿀 수 있어요.¦After a Yut or Mo you throw again, and you can use your results in <b>any order</b>. Here you have Do and Mo. Capture the opponent on T1. Tap the results below to switch between them.¦ユッやモが出たらもう一度投げ、出た目は<b>好きな順番</b>で使えます。ここにはトとモがあります。上1にいる相手をつかまえてみましょう。下の札をタップすると切り替わります。¦掷出牛或马可以再掷一次，掷到的点数<b>先用哪个都行</b>。现在有猪和马，试着吃掉上1的对方棋子。点下方的牌可以切换。
+좋아요. 도로 먼저 나갔으니,¦Good. You led with Do, so the next step fits.¦そのとおり。先にトを使ったので、次がうまくいきます。¦很好，先用了猪，下一步就顺了。
+모부터 쓰면 모 자리에서 길이 안으로 꺾여요. 도부터 써 보세요.¦If you use Mo first, you stop on the corner and the path turns inward. Try Do first.¦先にモを使うと角に止まり、そこから道が内側へ曲がってしまいます。まずトを使いましょう。¦先用马会停在角上，接着就拐进内侧的路了。先用猪试试。
+이제 모로 다섯 칸을 가면 꼭 맞습니다.¦Now five spaces with Mo lands you right on target.¦あとはモで5マス進めば、ちょうど届きます。¦接下来用马走五格，正好够到。
+순서 하나로 결과가 달라졌어요.¦Same throws, different order, very different result.¦使う順番ひとつで、結果が変わりました。¦只是换了先后，结果就大不一样。
+붉은 표시가 있는 가락만 배가 보이면 <b>빽도</b>예요. 한 칸 뒤로 갑니다. 도에 있는 말을 뒤로 보내 보세요.¦When only the stick with the red mark lands flat side up, it's a <b>Back-do</b>: one space back. Send the piece on R1 backward.¦赤い印の1本だけが平らな面を上にしたら<b>ペクト</b>。1マス戻ります。右1のコマを戻してみましょう。¦只有带红色标记的那根平面朝上，就是<b>退步猪</b>，要后退一格。把右1的棋子往后退吧。
+참먹이로 돌아왔어요. 그런데 이게 행운이에요.¦It's back on Start. And that turns out to be a lucky break.¦出発に戻りました。ところが、これが実は幸運なのです。¦退回了起点。没想到，这反而是好运。
+참먹이에 있으니 다음에 무엇이 나와도 바로 납니다!¦A piece on Start finishes with whatever you throw next!¦出発にいるので、次にどの目が出てもすぐ上がれます！¦既然已在起点，接下来无论掷出什么都能直接到家！
+한 바퀴를 돌지 않고 났어요. 판에 나간 말이 없을 때 나온 빽도는 그냥 넘어갑니다.¦Home without going around the board. If you throw a Back-do with no pieces on the board, it's simply skipped.¦1周せずに上がれました。盤上にコマがないときのペクトは、そのまま流れます。¦不用绕一圈就到家了。如果棋盘上没有己方棋子，掷出的退步猪会直接跳过。
+윷가락이 하나라도 <b>돗자리 밖</b>으로 나가면 낙이에요. 던진 것이 없던 일이 됩니다. 단추를 꾹 눌러 힘을 끝까지 모았다가 던져 보세요.¦If even one stick <b>leaves the mat</b>, you're out and the throw doesn't count. Hold the button until the power is full, then let go.¦1本でも<b>ござの外</b>に出ると「落ち」。その一投はなかったことになります。ボタンを長押しして、力を目いっぱいためて投げてみましょう。¦只要有一根木柶滚<b>出席子</b>就算出界，这一掷作废。按住按钮把力气蓄满，再松手掷出去看看。
+이번에는 살짝 눌렀다 떼 보세요. 힘이 약해도 나오는 결과는 공평합니다.¦This time, just tap the button. A gentle throw is every bit as fair.¦今度は軽く押して離してみましょう。弱く投げても、出る目の公平さは変わりません。¦这次轻点一下就松开。力气再小，结果也一样公平。
+살살 던지면 낙이 백 번에 한두 번, 끝까지 힘을 주면 세 번에 한 번쯤 나와요. 센 던지기는 보기에만 좋은 셈이죠.¦Throw gently and only one or two in a hundred go out. At full power it's about one in three. Hard throws are mostly for show.¦そっと投げれば「落ち」は100回に1、2回。目いっぱいの力だと3回に1回ほど出ます。強い投げは見栄えだけ、というわけです。¦轻轻掷，一百次里只有一两次出界；用尽全力，大约三次就有一次。猛力一掷，不过是看着痛快罢了。
+말 쓰는 요령¦Moving wisely¦コマ運びのコツ¦走棋诀窍
+개와 걸이 가장 잘 나와요. 백 번에 서른네 번쯤씩입니다. 그러니 상대보다 <b>두세 칸 앞</b>에 서면 위험하고, 한 칸이나 네댓 칸 앞은 한결 안전해요. 달아나 보세요.¦Gae and Geol come up most, about 34 times in 100 each. So <b>two or three spaces ahead</b> of an opponent is dangerous, while one, four or five is much safer. Make your escape.¦いちばん出やすいのはケとコルで、それぞれ100回に34回ほど。だから相手の<b>2、3マス前</b>は危険で、1マス前や4、5マス前のほうがずっと安全です。逃げてみましょう。¦最容易掷出的是狗和羊，各占一百次里的三十四次左右。所以停在对方<b>前面两三格</b>很危险，前面一格或四五格就安全得多。快逃吧。
+네 칸 앞이면 윷이 나와야 잡혀요.¦Four spaces ahead, only a Yut can catch you.¦4マス前なら、ユッが出ない限りつかまりません。¦领先四格，对方要掷出牛才能吃到你。
+뒷개의 말이 상대 두 칸 앞에 있어요. 그 말부터 옮겨 보세요.¦Your piece on T2 is only two spaces ahead of an opponent. Move that one first.¦上2のコマが相手の2マス前にいます。そのコマから動かしましょう。¦上2的棋子只领先对方两格，先走那一枚吧。
+잡으면 상대는 걸어온 만큼 잃고 나는 한 번 더 던져요. 멀리 온 말, 업힌 말을 잡을수록 이득이 큽니다. 어느 말을 잡을까요?¦A capture costs your opponent every space that piece has traveled, and you throw again. The farther it has come, or the bigger the stack, the more you gain. Which one will you capture?¦つかまえると、相手は進んだ分をすべて失い、あなたはもう一度投げられます。遠くまで来たコマや重なったコマほど、得が大きくなります。どちらをつかまえますか？¦吃子会让对方走过的路全部作废，你还能再掷一次。走得越远、叠得越多的棋子，吃掉就越划算。该吃哪一个呢？
+업힌 두 마리를 통째로 돌려보냈어요.¦You sent both stacked pieces back at once.¦重なった2匹をまとめて送り返しました。¦一口气把叠着的两枚都送了回去。
+그 말은 이제 막 나온 말이에요. 더 멀리 온 무리가 있어요.¦That piece has only just come in. There's a stack that has traveled much farther.¦そのコマはまだ出たばかりです。もっと遠くまで来た組がいますよ。¦那枚棋子才刚出发，还有走得更远的一叠呢。
+이 정도면 누구와 두어도 재미있을 거예요. 문제를 풀며 말 쓰는 눈을 길러 보세요.¦You're ready to take on anyone. Sharpen your eye with the puzzles.¦これでもう誰とでも楽しく遊べます。問題を解いて、コマ運びの目を養いましょう。¦学到这里，和谁玩都没问题了。去做做题，练练走棋的眼光吧。
+나¦You¦あなた¦你
+상대¦Opponent¦相手¦对方
+{0:이/가} 나왔어요. {1}입니다.¦{0}! {1}.¦{0}が出ました。{1}。¦掷出了“{0}”，{1}。
+네 칸에 한 번 더¦Four spaces and another throw¦4マス進んで、もう一回投げられます¦走四格，再掷一次
+다섯 칸에 한 번 더¦Five spaces and another throw¦5マス進んで、もう一回投げられます¦走五格，再掷一次
+돗자리 밖으로 나갔어요. 낙입니다.¦A stick left the mat. That's out.¦ござの外に出てしまいました。「落ち」です。¦滚到席子外面，出界了。
+빽도! 붉은 표시만 보이는, 한 칸 뒤로 가는 도예요.¦Back-do! Only the red mark is showing, so it's one space back.¦ペクト！赤い印だけが見える、1マス戻る目です。¦退步猪！只露出红色标记，要后退一格。
+다른 말을 골라 보세요¦Try a different piece¦別のコマを選んでみましょう¦换一枚棋子试试
+마치기¦Finish¦完了¦完成
+문제 풀러 가기¦Try the puzzles¦問題に挑戦¦去做题
+오늘의 문제 {0} / {1}¦Today's puzzle {0} of {1}¦今日の問題 {0} / {1}¦今日习题 {0} / {1}
+문제 {0} / {1}¦Puzzle {0} of {1}¦問題 {0} / {1}¦习题 {0} / {1}
+맞았어요¦Correct!¦正解です！¦答对了！
+더 좋은 수가 있어요¦There's a better move¦もっと良い手があります¦还有更好的走法
+다시¦Try again¦もう一度¦再试一次
+다음 문제¦Next puzzle¦次の問題¦下一题
+{0} 가운데 무엇으로 어느 말을 옮길까요?¦You have {0}. Which result, and which piece?¦出た目は{0}。どの目で、どのコマを動かしますか？¦手上有{0}，该用哪个走哪枚棋子？
+{0:으로/로} 어느 말을 옮길까요?¦You have {0}. Which piece will you move?¦出た目は{0}。どのコマを動かしますか？¦掷出了{0}，该走哪枚棋子？
+건너뛰기¦Skip¦スキップ¦跳过
+먼저 풀기¦Warm-up¦まずはここから¦入门
+가운데¦Medium¦ふつう¦进阶
+까다로운 것¦Tricky¦むずかしい¦烧脑
+오늘의 세 문제를 다 풀었어요¦You've solved all three of today's puzzles¦今日の3問をすべて解きました¦今天的三道题都做完了
+오늘의 세 문제 ({0}/3)¦Today's three puzzles ({0}/3)¦今日の3問（{0}/3）¦今日三题（{0}/3）
+강의¦Lessons¦レッスン¦课程
+들었어요¦Done¦修了¦已学
+말 쓰기 문제¦Puzzles¦コマ運びの問題¦走棋习题
+하¦1¦初¦易
+중¦2¦中¦中
+상¦3¦上¦难
+첫 승¦First win¦初勝利¦首胜
+처음으로 이겼어요¦Win your first game¦初めて勝ちました¦赢下第一局
+열 판 승리¦Ten wins¦10勝¦十胜
+열 번 이겼어요¦Win 10 games¦10回勝ちました¦累计赢10局
+윷판의 터줏대감¦Yut master¦ユンノリの主¦掷柶老手
+쉰 번 이겼어요¦Win 50 games¦50回勝ちました¦累计赢50局
+세 판 내리¦Three in a row¦3連勝¦三连胜
+잇달아 세 번 이겼어요¦Win 3 games in a row¦3回続けて勝ちました¦连赢3局
+일곱 판 내리¦Seven in a row¦7連勝¦七连胜
+잇달아 일곱 번 이겼어요¦Win 7 games in a row¦7回続けて勝ちました¦连赢7局
+동물 농장¦Whole barnyard¦動物制覇¦打遍农场
+다섯 동물을 모두 이겼어요¦Beat all five animals¦5匹の動物すべてに勝ちました¦战胜全部五位动物对手
+명마를 앞지르다¦Outrunning the horse¦名馬を越えて¦赛过千里马
+모돌이를 이겼어요¦Beat Modol¦モドリに勝ちました¦战胜千里马
+모야!¦It's a Mo!¦モだ！¦马到成功
+모를 스무 번 던졌어요¦Throw 20 Mos¦モを20回出しました¦累计掷出20次马
+모 모 모¦Mo, Mo, Mo¦モ・モ・モ¦三马齐出
+한 판에서 모를 세 번 던졌어요¦Throw 3 Mos in one game¦1局でモを3回出しました¦一局内掷出3次马
+날쌘 발¦Quick feet¦すばやい足¦身手敏捷
+말을 쉰 번 잡았어요¦Capture 50 pieces¦コマを50個つかまえました¦累计吃掉50枚棋子
+싹쓸이¦Clean sweep¦総取り¦横扫全场
+한 판에서 다섯 번 잡고 이겼어요¦Capture five times in one game and win¦1局で5個つかまえて勝ちました¦一局内吃掉5枚棋子并获胜
+넷을 업고¦All aboard¦4匹まとめて¦四子同归
+말 넷을 한꺼번에 냈어요¦Bring four pieces home at once¦4個のコマを一度に上がらせました¦四枚棋子一次到家
+묘수풀이¦Flawless¦完璧な一局¦完美一局
+아까운 수 없이 이겼어요¦Win without a missed move¦惜しい手なしで勝ちました¦零失误获胜
+뒤집기¦Comeback¦大逆転¦绝地翻盘
+승률 5% 아래에서 이겼어요¦Win from below a 5% win chance¦勝率5％未満から勝ちました¦在胜率不到5%时反败为胜
+쌀 한 말¦Sack of rice¦米一俵¦一袋白米
+마을 윷판에서 우승했어요¦Win the Village Cup¦村の大会で優勝しました¦在乡村赛夺冠
+비단 한 필¦Bolt of silk¦絹一反¦一匹绸缎
+고을 윷판에서 우승했어요¦Win the Town Cup¦町の大会で優勝しました¦在县城赛夺冠
+황소 주인¦Ox owner¦牛の持ち主¦牵牛而归
+한양 윷판에서 우승했어요¦Win the Capital Cup¦都の大会で優勝しました¦在京城赛夺冠
+한자리에¦Around one table¦ひとつの盤を囲んで¦同席而坐
+한 기기에서 함께 뒀어요¦Play together on one device¦1台の端末で一緒に遊びました¦在同一台设备上一起玩
+멀리서도¦Miles apart¦離れていても¦天涯同局
+멀리 있는 사람과 뒀어요¦Play with someone online¦オンラインで対戦しました¦和远方的人对局
+윷 박사¦Yut scholar¦ユンノリ博士¦掷柶博士
+강의를 모두 들었어요¦Finish every lesson¦すべてのレッスンを終えました¦学完全部课程
+말 쓰기 달인¦Puzzle expert¦コマ運びの達人¦走棋达人
+문제 서른 개를 맞혔어요¦Solve 30 puzzles¦30問に正解しました¦答对30道题
+새해 첫 윷¦First throw of the year¦新年の初投げ¦新年第一掷
+윷점을 봤어요¦Read your yut fortune¦ユッ占いをしました¦占卜一次新年运势
+단골¦Regular¦常連さん¦老朋友
+열흘을 찾아왔어요¦Play on 10 different days¦10日間遊びました¦累计来玩10天
+아직 끝낸 판이 없어요. 한 판을 마치면 승률과 운, 말 쓰는 솜씨가 여기에 쌓여요.¦No finished games yet. Once you complete one, your win rate, luck and skill will show up here.¦まだ終えた対局がありません。1局終えると、勝率や運、コマ運びの腕前がここに記録されます。¦还没有下完的对局。下完一局后，胜率、手气和走棋水平都会记录在这里。
+끝낸 판¦Games¦対局数¦对局数
+승률¦Win rate¦勝率¦胜率
+최다 연승¦Best streak¦最多連勝¦最长连胜
+잡은 말¦Captures¦捕獲数¦吃子数
+상대마다¦By opponent¦相手別¦各对手战绩
+{0}판 {1}승¦{0} played, {1} won¦{0}戦{1}勝¦{0}局{1}胜
+요즘 {0}판¦Last {0} games¦最近の{0}局¦最近{0}局
+던지기 운은 한 판에 {0}, 말 쓰기로 놓친 승률은 한 판에 {1}%p예요. 놓친 승률이 0에 가까울수록 말을 잘 쓰는 거예요.¦Per game, throwing luck is {0} and your moves miss {1} points of win chance. The closer the second number is to 0, the better you're playing.¦1局あたりの投げ運は{0}、コマ運びで逃した勝率は{1}ポイントです。逃した勝率が0に近いほど、上手に指せています。¦平均每局手气为{0}，走棋错失胜率{1}个百分点。错失的胜率越接近0，说明走得越好。
+모 {0}번, 윷 {1}번, 낙 {2}번¦Mo {0}, Yut {1}, Out {2}¦モ {0}回、ユッ {1}回、落ち {2}回¦马{0}次，牛{1}次，出界{2}次
+배지 {0} / {1}¦Badges {0} / {1}¦バッジ {0} / {1}¦徽章 {0} / {1}
+기록 내보내기¦Export data¦記録を書き出す¦导出记录
+기록 가져오기¦Import data¦記録を読み込む¦导入记录
+내 기록¦Your stats¦あなたの戦績¦我的战绩
+윷놀이 기록¦yutnori-data¦ユンノリの記録¦掷柶戏记录
+기록을 가져왔어요¦Your data has been imported¦記録を読み込みました¦记录已导入
+윷놀이 기록 파일이 아니에요¦That isn't a Yutnori data file¦ユンノリの記録ファイルではありません¦这不是掷柶戏的记录文件
+윷가락¦Yut sticks¦ユッ¦木柶
+말판¦Board¦盤¦棋盘
+바닥¦Floor¦床¦地面
+한양 윷판에서 우승하면 열려요¦Win the Capital Cup to unlock¦都の大会で優勝すると使えます¦在京城赛夺冠后解锁
+{0}판을 두면 열려요 ({1}/{0})¦Play {0} games to unlock ({1}/{0})¦{0}局遊ぶと使えます（{1}/{0}）¦玩满{0}局后解锁（{1}/{0}）
+손님{0}¦Guest {0}¦ゲスト{0}¦玩家{0}
+구경하고 있어요. 빈자리가 있으면 메뉴에서 앉을 수 있어요.¦You're watching. If a seat is open, you can take it from the menu.¦観戦中です。空いた席があれば、メニューから座れます。¦你正在观战。如果有空位，可以从菜单入座。
+연결이 느려요. 다시 해 보세요.¦The connection is slow. Please try again.¦接続が遅いようです。もう一度お試しください。¦网络有点慢，请再试一次。
+멀리서 함께¦Play online¦オンラインで遊ぶ¦线上同玩
+● 내 차례 · 윷놀이¦● Your turn · Yutnori¦● あなたの番 · ユンノリ¦● 轮到你了 · 掷柶戏
+나간 자리는 컴퓨터가 대신 둬요. 같은 주소로 오면 이어서 둘 수 있어요.¦The computer will play for you. Open the same link to come back to your seat.¦席を外している間はコンピューターが代わります。同じリンクを開けば、続きから遊べます。¦离开后由电脑代打，打开同一个链接就能回来接着玩。
+모 나와라!¦Come on, Mo!¦モ、出ろ！¦来个马！
+아이고!¦Oh no!¦あちゃー！¦哎呀！
+살살 던져요¦Throw gently¦そっと投げてね¦轻点掷哦
+업고 가자¦Let's stack up¦重ねていこう¦叠起来走
+한 판 더!¦One more game!¦もう一局！¦再来一局！
+잘했어요¦Well played¦お見事¦走得漂亮
+제 차례예요?¦Is it my turn?¦私の番ですか？¦轮到我了吗？
+주소 QR 코드¦QR code for the link¦リンクのQRコード¦链接二维码
+내 이름¦Your name¦あなたの名前¦我的名字
+자리를 찾고 있어요…¦Finding the room…¦部屋を探しています…¦正在寻找房间…
+주소 복사¦Copy link¦リンクをコピー¦复制链接
+보내기¦Share¦共有¦分享
+이 주소를 연 사람이 모두 이 방에 모여요. 가입은 필요 없고, 기기끼리 바로 이어지므로 상대 기기에 내 인터넷 주소(IP)가 보일 수 있어요.¦Everyone who opens this link joins this room. No sign-up needed. Devices connect directly, so other players' devices may be able to see your IP address.¦このリンクを開いた人は、全員この部屋に集まります。登録は不要です。端末どうしが直接つながるため、相手の端末にあなたのIPアドレスが見える場合があります。¦打开这个链接的人都会来到这个房间，无需注册。由于设备之间直接相连，对方的设备可能会看到你的IP地址。
+주소를 복사했어요. 카카오톡에 붙여 넣어 보내세요.¦Link copied. Paste it into a message to invite people.¦リンクをコピーしました。メッセージに貼り付けて送ってください。¦链接已复制，粘贴到聊天里发给朋友吧。
+주소를 길게 눌러 복사하세요.¦Press and hold the link to copy it.¦リンクを長押ししてコピーしてください。¦请长按链接进行复制。
+같이 윷 한 판 놀아요!¦Come play Yutnori with me!¦一緒にユンノリで遊ぼう！¦来和我玩一局掷柶戏吧！
+아직 연결되지 않아요. 인터넷이나 회사 방화벽을 확인해 보세요.¦Still not connected. Check your internet connection or your office firewall.¦まだ接続できません。インターネット接続や社内のファイアウォールを確認してください。¦仍未连接。请检查网络，或确认公司防火墙是否拦截。
+방을 여는 중이에요…¦Opening the room…¦部屋を開いています…¦正在创建房间…
+{0}명이 모였어요¦{0} people are here¦{0}人が集まりました¦已有{0}人加入
+방이 열렸어요. 아래 주소를 보내 보세요.¦The room is open. Send the link below to invite people.¦部屋が開きました。下のリンクを送って招待しましょう。¦房间已开，把下面的链接发给朋友吧。
+편¦Teams¦チーム¦队伍
+자리¦Seats¦席¦座位
+홍편¦Red team¦赤組¦红队
+청편¦Blue team¦青組¦蓝队
+비면 컴퓨터가 둬요¦If empty, the computer plays¦空いていればコンピューターが入ります¦没人时由电脑代打
+다른 편으로¦Switch teams¦チームを移る¦换队
+컴퓨터¦Computer¦コンピューター¦电脑
+먼저 고른 사람이 있어 이번 판은 {0:으로/로} 둬요.¦Someone picked that animal first, so you'll be the {0} this time.¦先に選んだ人がいるため、今回は{0}になります。¦这个动物已经有人先选了，这局你用{0}。
+겨루기¦Match¦対戦形式¦对战方式
+따로따로¦Everyone for themselves¦個人戦¦各自为战
+두 편으로¦Two teams¦2チーム戦¦两队对抗
+컴퓨터와 먼저 시작하기¦Start against the computer¦コンピューターと先に始める¦先和电脑玩
+마을 윷판¦Village Cup¦村の大会¦乡村赛
+쌀¦Rice¦米¦米
+말 두 개로 겨루는 가벼운 판¦A light game with two pieces each¦コマ2つの気軽な勝負¦每人两枚棋子的轻松对局
+방앗간 끝순이¦The Miller¦粉屋の娘¦磨坊姑娘
+대장간 쇠돌이¦The Blacksmith¦鍛冶屋¦铁匠
+주막 분이¦The Innkeeper¦宿屋の女将¦客栈老板娘
+나루터 덕배¦The Ferryman¦渡し守¦摆渡人
+떡집 언년이¦The Baker¦餅屋のおかみ¦糕饼铺大婶
+꿩잡이 만수¦The Hunter¦猟師¦猎户
+옹기장이 칠복¦The Potter¦焼き物師¦陶匠
+고을 윷판¦Town Cup¦町の大会¦县城赛
+비단¦Silk¦絹¦绸缎
+말 세 개, 이름난 사람들이 모여요¦Three pieces each, against the town's best¦コマ3つ。町の名手が集まります¦每人三枚棋子，各路好手云集
+포목점 단이¦The Draper¦反物屋¦布庄姑娘
+사또댁 도령¦The Young Noble¦若様¦县令公子
+약방 노마님¦The Herbalist¦薬屋のご隠居¦药铺老夫人
+장돌뱅이 개동¦The Peddler¦行商人¦货郎
+이방 어른¦The Clerk¦役所の書記¦衙门师爷
+활터 무쇠¦The Archer¦弓の名手¦神箭手
+서당 훈장¦The Schoolmaster¦書堂の先生¦私塾先生
+한양 윷판¦Capital Cup¦都の大会¦京城赛
+황소¦Ox¦牛¦牛
+말 네 개, 전국의 고수와 황소를 걸고¦Four pieces each, the nation's masters, and an ox at stake¦コマ4つ。全国の名人と牛をかけて¦每人四枚棋子，与全国高手争夺一头牛
+남산골 선비¦The Scholar¦南山の学者¦南山书生
+종로 거상¦The Rich Merchant¦鍾路の豪商¦钟路富商
+육의전 행수¦The Guild Master¦大店の主人¦大商行掌柜
+제주 해녀¦The Jeju Diver¦済州の海女¦济州海女
+평양 명인¦The Pyongyang Ace¦平壌の名人¦平壤名手
+궁궐 상궁¦The Court Lady¦宮中の女官¦宫中尚宫
+윷 임금¦The Yut King¦ユンノリの王¦掷柶之王
+우승했어요!¦You won the cup!¦優勝です！¦夺冠了！
+쌀을 상으로 받았어요. 다음 마당이 기다려요.¦You take home a sack of rice. The next cup awaits.¦賞品のお米をもらいました。次の大会が待っています。¦赢得一袋白米。下一场大赛在等着你。
+비단을 상으로 받았어요. 다음 마당이 기다려요.¦You take home a bolt of silk. The next cup awaits.¦賞品の絹をもらいました。次の大会が待っています。¦赢得一匹绸缎。下一场大赛在等着你。
+황소를 끌고 돌아갑니다. 나전칠기 윷가락도 드려요.¦You lead the ox home, along with a set of mother-of-pearl yut sticks.¦牛を引いて帰ります。螺鈿のユッもどうぞ。¦你牵着牛凯旋，还得到了一副螺钿木柶。
+이번에는 여기까지예요¦Out of the running this time¦今回はここまで¦这次止步于此
+우승은 {0}. 언제든 다시 나올 수 있어요.¦The champion is {0}. You're welcome back any time.¦優勝は{0}。いつでもまた挑戦できます。¦冠军是{0}。随时欢迎再来挑战。
+{0} 상대, {1}¦{0}: {1}¦{0}の相手は{1}¦{0}对手：{1}
+말 {0}개로 겨뤄요. 대회에서는 훈수를 받을 수 없어요.¦You'll play with {0} pieces each. Hints are off in tournaments.¦コマは{0}つずつ。大会ではヒントを使えません。¦每人{0}枚棋子。大赛中不能使用支招。
+다음 대회 고르기¦Choose the next cup¦次の大会を選ぶ¦选择下一场大赛
+대회 고르기¦Choose a cup¦大会を選ぶ¦选择大赛
+그만두기¦Withdraw¦棄権する¦退出比赛
+이어서 두기¦Resume match¦続きから¦继续比赛
+{0} 시작하기¦Start the {0}¦{0}を始める¦开始{0}
+여덟이 겨뤄 세 번 이기면 우승이에요. 옛날 윷대회처럼 상이 걸려 있어요.¦Eight players enter, and three wins in a row take the cup. Just like the village contests of old, there's a prize to be won.¦8人で競い、3回勝てば優勝です。昔ながらの大会のように、賞品がかかっています。¦八人参赛，连胜三场就能夺冠。和旧时的掷柶大赛一样，有奖品等着你。
+{0}에서 우승하면 열려요¦Win the {0} to unlock¦{0}で優勝すると参加できます¦在{0}夺冠后开放
+우승 {0}번¦Won {0}×¦優勝{0}回¦夺冠{0}次
+새해 윷점¦New Year yut fortune¦新年のユッ占い¦新年柶卜
+설날이면 윷을 세 번 던져 한 해를 점쳤어요. 세 번 나온 것을 이으면 예순네 괘 가운데 하나가 됩니다.¦On Lunar New Year, Koreans would throw the yut sticks three times to read the year ahead. Your three throws lead to one of 64 fortunes.¦韓国では旧正月に、ユッを3回投げて一年を占いました。3回の目の組み合わせで、64の卦のうちひとつが決まります。¦韩国人过春节时，会掷三次木柶来占卜一年的运势。三次的结果连起来，就对应六十四卦中的一卦。
+{0}년 한 해를 마음에 떠올리고 던지세요.¦Picture the year {0} in your mind, then throw.¦{0}年の一年を思い浮かべながら投げてください。¦心里想着{0}年，然后掷出去吧。
+첫 번째 던지기¦First throw¦1投目を投げる¦掷第一次
+{0}년 윷점¦Yut fortune for {0}¦{0}年のユッ占い¦{0}年柶卜
+조심하면 좋은 해¦A year to take care¦慎重にいきたい年¦宜谨慎的一年
+잔잔한 해¦A calm year¦穏やかな年¦平稳的一年
+운이 트이는 해¦A year of good fortune¦運がひらける年¦好运渐开的一年
+점사는 조선 후기 유득공의 『경도잡지』에서 왔고, 풀이는 재미로 읽도록 새로 썼어요.¦The verses come from Gyeongdo Japji, an 18th-century book of Seoul customs by the scholar Yu Deuk-gong. The readings were newly written, just for fun.¦卦の言葉は、朝鮮後期の学者・柳得恭の『京都雑志』によるものです。解説は気軽に楽しめるよう新たに書きました。¦卦辞出自朝鲜王朝后期学者柳得恭的《京都杂志》，解读为全新撰写，仅供娱乐。
+다시 던지기¦Throw again¦もう一度投げる¦重新掷
+한 번 더 던지기¦Throw again¦もう一回占う¦再占一次
+자랑하기¦Share¦共有する¦分享
+글을 복사했어요. 붙여 넣어 보내세요.¦Copied. Paste it wherever you like.¦コピーしました。貼り付けて送ってください。¦已复制，粘贴发给朋友吧。
+이 브라우저에서는 보낼 수 없어요¦This browser can't share¦このブラウザーでは共有できません¦当前浏览器不支持分享
+느긋한 돼지¦The easygoing pig¦のんびり屋の豚¦慢悠悠的猪
+새 말 내보내기를 좋아해요. 처음 겨루기에 알맞아요.¦Loves bringing in new pieces. A great first opponent¦新しいコマを出すのが大好き。最初の相手にぴったりです。¦最喜欢派新棋子上场，适合当第一个对手。
+신난 개¦The excitable dog¦はしゃぎ屋の犬¦兴冲冲的狗
+잡을 수 있으면 앞뒤 안 가리고 덤벼요.¦Goes for every capture, whatever the risk¦つかまえられるなら、後先考えず飛びかかります。¦只要能吃子，就不顾一切扑上去。
+조심쟁이 양¦The cautious sheep¦用心深い羊¦小心翼翼的羊
+잡힐 자리를 피해 멀찍이 다녀요.¦Keeps well clear of danger¦つかまりそうな場所を避け、距離をとって進みます。¦避开危险的格子，总是离得远远的。
+듬직한 소¦The dependable ox¦頼もしい牛¦稳重可靠的牛
+업어서 한꺼번에 나르기를 좋아해요.¦Likes to stack up and carry everyone home¦コマを重ねて、まとめて運ぶのが得意です。¦喜欢把棋子叠起来一起送回家。
+윷판의 명마¦The champion horse¦ユンノリの名馬¦棋盘上的千里马
+판을 끝까지 읽고 가장 좋은 수만 둬요.¦Reads the whole game and plays only the best moves¦最後まで読み切り、最善の手だけを選びます。¦通盘算到底，只走最好的一步。
+이 수로 이깁니다¦This move wins the game¦この手で勝ちです¦这一步直接获胜
+업힌 무리를 통째로 잡고 한 번 더 던집니다¦Captures a whole stack and earns another throw¦重なったコマをまとめてつかまえ、もう一度投げられます¦一举吃掉一叠棋子，还能再掷一次
+상대 말을 잡고 한 번 더 던집니다¦Captures a piece and earns another throw¦相手のコマをつかまえ、もう一度投げられます¦吃掉对方棋子，还能再掷一次
+한 번 더 던지는 칸입니다¦Lands on a Throw Again space¦もう一回投げられるマスです¦停在“再掷一次”的格子上
+기다리던 말을 업고 갑니다¦Picks up a waiting piece¦待機中のコマをおんぶして進みます¦捎上一枚等候的棋子
+풍덩 칸이라 처음으로 돌아갑니다¦Falls in the water and goes back to the beginning¦ドボンのマスで、ふりだしに戻ります¦掉进水里，要从头再来
+말 {0}개가 한꺼번에 납니다¦Brings {0} pieces home at once¦コマ{0}個が一度に上がります¦{0}枚棋子一次到家
+말 하나가 납니다¦Brings a piece home¦コマが1つ上がります¦一枚棋子到家
+업어서 함께 다닙니다¦Stacks up to travel together¦重なって一緒に進めます¦叠在一起同行
+방에 서면 가장 짧은 길로 나갑니다¦The Center opens the shortest way home¦中央に止まれば、いちばん短い道で帰れます¦停在中心，可以走最短的路回家
+모서리에 서면 지름길로 들어갑니다¦The corner opens the shortcut¦角に止まれば、近道に入れます¦停在角上，可以拐进近路
+쫓기던 말이 달아납니다¦Gets a threatened piece to safety¦狙われていたコマが逃げられます¦让受威胁的棋子脱险
+당장 잡힐 걱정이 적은 자리입니다¦A safe spot for now¦当面つかまる心配の少ない場所です¦这里暂时比较安全
+잡힐 수 있지만 그만큼 얻는 것이 큽니다¦Risky, but well worth it¦つかまる危険はありますが、見返りも大きい手です¦虽然可能被吃，但收益更大
+판 전체로 볼 때 가장 유리합니다¦The strongest choice overall¦盤面全体で見て、いちばん有利です¦从全局看最为有利
+대청마루¦Hanok hall¦韓屋の板の間¦韩屋厅堂
+쪽빛 비단¦Indigo silk¦藍染めの絹¦靛蓝绸缎
+눈 온 마당¦Snowy yard¦雪の庭¦雪中庭院
+밤나무¦Chestnut¦栗の木¦栗木
+박달나무¦Birch¦樺の木¦桦木
+먹감나무¦Persimmon heartwood¦黒柿¦黑柿木
+색동¦Rainbow stripes¦セクトン（五色縞）¦七彩条纹
+나전칠기¦Mother-of-pearl¦螺鈿¦螺钿
+옻칠과 한지¦Lacquer and hanji¦漆と韓紙¦漆与韩纸
+오동나무¦Paulownia¦桐の木¦梧桐木
+{0}: {1}.¦{0}. {1}.¦{0}。{1}。¦{0}。{1}。
+h:던지기¦Throws¦投げ¦掷柶

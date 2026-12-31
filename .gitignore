@@ -1,0 +1,4 @@
+node_modules
+engine/net.bin
+__pycache__
+*.map
